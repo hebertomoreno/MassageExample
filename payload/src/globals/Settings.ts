@@ -14,6 +14,7 @@ const linkFields = [
 export const Settings: GlobalConfig = {
   slug: 'settings',
   label: 'Site settings',
+  admin: { group: 'Website' },
   access: { read: () => true },
   versions: { drafts: { autosave: { interval: 400 } } },
   fields: [

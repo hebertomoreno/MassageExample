@@ -43,6 +43,10 @@ export default buildConfig({
       baseDir: path.resolve(dirname),
     },
     meta: { titleSuffix: ' · Serenity (Payload)' },
+    components: {
+      // Welcome panel with shortcuts, above the collection cards.
+      beforeDashboard: ['/components/admin/Welcome#Welcome'],
+    },
     // Side-by-side live preview of the page being edited.
     livePreview: {
       collections: ['pages'],

@@ -9,6 +9,8 @@ const toStatic = (url?: string | null) => (url ? url.replace(/^(https?:\/\/[^/]+
 
 export const Media: CollectionConfig = {
   slug: 'media',
+  labels: { singular: 'Image', plural: 'Images' },
+  admin: { group: 'Website' },
   access: {
     read: () => true,
   },
