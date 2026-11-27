@@ -35,14 +35,16 @@ git push -u origin main
    - Deploy. **The first build fails without a database, which is expected.**
 2. **Project → Storage → Create Database → Neon (Postgres), free plan → Connect.** This adds `DATABASE_URL`.
    Vercel creates the database for you, so no separate signup is needed.
-3. **Seed it from your laptop.** In the Storage tab, open the database's `.env.local` snippet and copy
-   `DATABASE_URL`. Then run:
+3. **Seed it from your laptop.** Paste the database URL into `DATABASE_URL` in `payload/.env.vercel`.
+   That file is gitignored, and its secrets are already generated. Then run:
 
    ```bash
    nvm use
-   DATABASE_URL='postgres://…copied…' SEED_ADMIN_PASSWORD='pick-a-private-one' \
-     npm run seed:hosted -w @massage/payload
+   npm run seed:vercel -w @massage/payload
    ```
+
+   Import the same file in **Settings → Environment Variables** so Vercel gets `PAYLOAD_SECRET`,
+   `CRON_SECRET` and the rest.
 
    This creates the tables, the pages, and two logins:
    - `client@example.com` / `massage-demo-123`: shown on the picker

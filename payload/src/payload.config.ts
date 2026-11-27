@@ -2,7 +2,7 @@ import { sqliteAdapter } from '@payloadcms/db-sqlite'
 import { postgresAdapter } from '@payloadcms/db-postgres'
 import { migrations } from './migrations'
 import { resetDemoEndpoint } from './seed/endpoint'
-import { serverURL } from './lib/serverURL'
+import { allowedOrigins, requestOrigin, serverURL } from './lib/serverURL'
 import { lexicalEditor } from '@payloadcms/richtext-lexical'
 import path from 'path'
 import { buildConfig } from 'payload'
@@ -34,6 +34,9 @@ const pagePath = (slug?: string) => (!slug || slug === 'home' ? '' : `/${slug}`)
 
 export default buildConfig({
   serverURL,
+  // Origins allowed to use the login cookie (production, deployment and branch URLs on Vercel).
+  csrf: allowedOrigins,
+  cors: allowedOrigins,
   admin: {
     user: Users.slug,
     importMap: {
@@ -45,8 +48,9 @@ export default buildConfig({
       collections: ['pages'],
       globals: ['settings'],
       openByDefault: true,
-      url: ({ data, globalConfig }) =>
-        `${serverURL}/preview${globalConfig ? '' : pagePath(data?.slug)}`,
+      // Same address the editor is using, so the preview iframe is same-origin and gets the login cookie.
+      url: ({ data, globalConfig, req }) =>
+        `${requestOrigin(req.headers)}/preview${globalConfig ? '' : pagePath(data?.slug)}`,
       breakpoints: [
         { label: 'Mobile', name: 'mobile', width: 390, height: 844 },
         { label: 'Tablet', name: 'tablet', width: 820, height: 1180 },

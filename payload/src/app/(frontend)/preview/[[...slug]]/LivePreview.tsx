@@ -14,16 +14,16 @@ import { toSharedPage, toSharedSettings } from '@/lib/toShared'
 export function LivePreview({
   initialPage,
   initialSettings,
-  serverURL,
 }: {
   initialPage: Page
   initialSettings: Setting
-  serverURL: string
 }) {
   const [page, setPage] = useState(initialPage)
   const [settings, setSettings] = useState(initialSettings)
 
   useEffect(() => {
+    // The admin and this preview are the same app, so the admin's origin is our own origin.
+    const serverURL = window.location.origin
     const onMessage = async (event: MessageEvent) => {
       if (!isLivePreviewEvent(event, serverURL)) return
       const isSettings = event.data?.globalSlug === 'settings'
@@ -41,7 +41,7 @@ export function LivePreview({
     window.addEventListener('message', onMessage)
     ready({ serverURL })
     return () => window.removeEventListener('message', onMessage)
-  }, [initialPage, initialSettings, serverURL])
+  }, [initialPage, initialSettings])
 
   return <SitePage page={toSharedPage(page)} settings={toSharedSettings(settings)} />
 }

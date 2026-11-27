@@ -14,3 +14,6 @@ elementor/wordpress/
 .DS_Store
 tina/__generated__/
 sites/tina/public/admin/
+
+# Hosted (Vercel) secrets: never commit
+.env.vercel

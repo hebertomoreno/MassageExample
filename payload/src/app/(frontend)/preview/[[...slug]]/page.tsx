@@ -2,7 +2,6 @@ import { headers } from 'next/headers'
 import { notFound, redirect } from 'next/navigation'
 import { getPage, getSettings, payloadClient, slugFromParams } from '@/lib/data'
 import { LivePreview } from './LivePreview'
-import { serverURL } from '@/lib/serverURL'
 
 type Props = { params: Promise<{ slug?: string[] }> }
 
@@ -23,7 +22,6 @@ export default async function PreviewPage({ params }: Props) {
     <LivePreview
       initialPage={page}
       initialSettings={settings}
-      serverURL={serverURL}
     />
   )
 }
