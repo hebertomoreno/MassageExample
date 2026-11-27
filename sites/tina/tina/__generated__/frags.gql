@@ -1,0 +1,101 @@
+fragment PageParts on Page {
+  __typename
+  title
+  seoDescription
+  blocks {
+    __typename
+    ... on PageBlocksHero {
+      heading
+      subheading
+      image
+      ctaLabel
+      ctaLink
+      background
+      spacing
+    }
+    ... on PageBlocksTextSection {
+      heading
+      body
+      image
+      imageSide
+      background
+      spacing
+    }
+    ... on PageBlocksServicesGrid {
+      heading
+      intro
+      items {
+        __typename
+        name
+        description
+        duration
+        price
+        image
+      }
+      background
+      spacing
+    }
+    ... on PageBlocksTestimonials {
+      heading
+      items {
+        __typename
+        quote
+        author
+      }
+      background
+      spacing
+    }
+    ... on PageBlocksCtaBanner {
+      heading
+      text
+      buttonLabel
+      buttonLink
+      background
+      spacing
+    }
+    ... on PageBlocksContact {
+      heading
+      address
+      phone
+      email
+      hours
+      mapEmbedUrl
+      bookingUrl
+      formAction
+      background
+      spacing
+    }
+    ... on PageBlocksFaq {
+      heading
+      items {
+        __typename
+        question
+        answer
+      }
+      background
+      spacing
+    }
+  }
+}
+
+fragment SettingsParts on Settings {
+  __typename
+  siteName
+  logo
+  primaryColor
+  accentColor
+  fontChoice
+  navLinks {
+    __typename
+    label
+    url
+  }
+  bookingLabel
+  bookingUrl
+  footerText
+  socialLinks {
+    __typename
+    label
+    url
+  }
+}

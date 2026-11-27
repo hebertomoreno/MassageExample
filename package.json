@@ -1,0 +1,31 @@
+{
+  "name": "massage-cms-comparison",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "shared",
+    "payload",
+    "sites/*"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "predev": "node scripts/check-node.mjs",
+    "dev": "concurrently --names payload,directus,directus-site,tina,elementor --prefix-colors green,magenta,blue,yellow,cyan \"npm:dev:payload\" \"npm:dev:directus\" \"npm:dev:directus-site\" \"npm:dev:tina\" \"npm:dev:elementor\"",
+    "dev:payload": "npm run dev -w @massage/payload",
+    "dev:directus": "npm start --prefix directus",
+    "dev:directus-site": "npm run dev -w @massage/site-directus",
+    "dev:tina": "npm run dev -w @massage/site-tina",
+    "dev:elementor": "npm start --prefix elementor",
+    "seed:payload": "npm run seed -w @massage/payload",
+    "seed:directus": "npm run seed --prefix directus",
+    "seed:tina": "node sites/tina/scripts/seed.mjs",
+    "setup:directus": "npm install --prefix directus && npm run bootstrap --prefix directus",
+    "setup:elementor": "npm install --prefix elementor && npm run setup --prefix elementor",
+    "placeholders": "node shared/scripts/make-placeholders.mjs"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.7"
+  }
+}

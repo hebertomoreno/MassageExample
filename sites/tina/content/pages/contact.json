@@ -1,0 +1,19 @@
+{
+  "title": "Contact / Book",
+  "seoDescription": "Book a massage or get in touch. Lorem ipsum.",
+  "blocks": [
+    {
+      "_template": "contact",
+      "heading": "Get in touch",
+      "address": "123 Lorem Street, Ipsum City, CA 90210",
+      "phone": "(555) 123-4567",
+      "email": "hello@example.com",
+      "hours": "Mon–Fri: 9am – 7pm\n\nSaturday: 10am – 4pm\n\nSunday: Closed",
+      "mapEmbedUrl": "https://www.openstreetmap.org/export/embed.html?bbox=-118.42%2C34.06%2C-118.38%2C34.09&layer=mapnik",
+      "bookingUrl": "https://calendly.com",
+      "formAction": "https://formspree.io/f/your-form-id",
+      "background": "light",
+      "spacing": "normal"
+    }
+  ]
+}

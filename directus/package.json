@@ -1,0 +1,15 @@
+{
+  "name": "massage-directus-server",
+  "private": true,
+  "description": "Directus CMS server for the massage example (SQLite, no Docker). Kept outside the npm workspace.",
+  "type": "module",
+  "scripts": {
+    "bootstrap": "directus bootstrap",
+    "start": "directus start",
+    "seed": "node scripts/seed.mjs"
+  },
+  "dependencies": {
+    "directus": "12.7.0",
+    "@directus/sdk": "27.2.0"
+  }
+}

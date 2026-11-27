@@ -1,0 +1,43 @@
+{
+  "title": "FAQ",
+  "seoDescription": "Frequently asked questions. Lorem ipsum.",
+  "blocks": [
+    {
+      "_template": "faq",
+      "heading": "Frequently asked questions",
+      "items": [
+        {
+          "question": "What should I wear to my appointment?",
+          "answer": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Wear whatever is comfortable; you'll be draped at all times."
+        },
+        {
+          "question": "How early should I arrive?",
+          "answer": "Sed do eiusmod tempor incididunt ut labore. Please arrive 10 minutes early to fill in a short intake form."
+        },
+        {
+          "question": "Do you accept gift cards?",
+          "answer": "Ut enim ad minim veniam, quis nostrud exercitation. Yes, gift cards are available in any amount."
+        },
+        {
+          "question": "What is your cancellation policy?",
+          "answer": "Duis aute irure dolor in reprehenderit. Please give us 24 hours' notice to avoid a cancellation fee."
+        },
+        {
+          "question": "Is massage safe during pregnancy?",
+          "answer": "Excepteur sint occaecat cupidatat non proident. Yes, after the first trimester, with our prenatal massage."
+        }
+      ],
+      "background": "light",
+      "spacing": "roomy"
+    },
+    {
+      "_template": "ctaBanner",
+      "heading": "Still have questions?",
+      "text": "Lorem ipsum dolor sit amet. We're happy to help.",
+      "buttonLabel": "Contact us",
+      "buttonLink": "/contact",
+      "background": "sand",
+      "spacing": "compact"
+    }
+  ]
+}

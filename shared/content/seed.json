@@ -1,0 +1,93 @@
+{
+  "settings": {
+    "siteName": "Serenity Massage",
+    "primaryColor": "#5f7a61",
+    "accentColor": "#c9a27e",
+    "fontChoice": "classic",
+    "bookingUrl": "/contact",
+    "bookingLabel": "Book now",
+    "navLinks": [
+      { "label": "Home", "url": "/" },
+      { "label": "Services", "url": "/services" },
+      { "label": "About", "url": "/about" },
+      { "label": "FAQ", "url": "/faq" },
+      { "label": "Contact", "url": "/contact" }
+    ],
+    "footerText": "© 2026 Serenity Massage. Lorem ipsum dolor sit amet.",
+    "socialLinks": [
+      { "label": "Instagram", "url": "https://instagram.com" },
+      { "label": "Facebook", "url": "https://facebook.com" }
+    ]
+  },
+  "services": [
+    { "name": "Swedish Massage", "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Gentle, flowing strokes to ease tension.", "duration": "60 min", "price": "$90", "image": "swedish.jpg" },
+    { "name": "Deep Tissue", "description": "Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Focused pressure for knots.", "duration": "60 min", "price": "$110", "image": "deep-tissue.jpg" },
+    { "name": "Hot Stone", "description": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.", "duration": "75 min", "price": "$125", "image": "hot-stone.jpg" },
+    { "name": "Prenatal Massage", "description": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat.", "duration": "60 min", "price": "$100", "image": "prenatal.jpg" },
+    { "name": "Sports Massage", "description": "Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt.", "duration": "45 min", "price": "$85", "image": "sports.jpg" },
+    { "name": "Aromatherapy", "description": "Curabitur pretium tincidunt lacus. Nulla gravida orci a odio, essential oils included.", "duration": "90 min", "price": "$140", "image": "aromatherapy.jpg" }
+  ],
+  "testimonials": [
+    { "quote": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. I left feeling completely renewed.", "author": "Maria L." },
+    { "quote": "Sed ut perspiciatis unde omnis iste natus error sit voluptatem. The best massage in town.", "author": "James R." },
+    { "quote": "Nemo enim ipsam voluptatem quia voluptas sit aspernatur. Calm, professional and kind.", "author": "Priya S." }
+  ],
+  "faq": [
+    { "question": "What should I wear to my appointment?", "answer": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Wear whatever is comfortable; you'll be draped at all times." },
+    { "question": "How early should I arrive?", "answer": "Sed do eiusmod tempor incididunt ut labore. Please arrive 10 minutes early to fill in a short intake form." },
+    { "question": "Do you accept gift cards?", "answer": "Ut enim ad minim veniam, quis nostrud exercitation. Yes, gift cards are available in any amount." },
+    { "question": "What is your cancellation policy?", "answer": "Duis aute irure dolor in reprehenderit. Please give us 24 hours' notice to avoid a cancellation fee." },
+    { "question": "Is massage safe during pregnancy?", "answer": "Excepteur sint occaecat cupidatat non proident. Yes, after the first trimester, with our prenatal massage." }
+  ],
+  "pages": [
+    {
+      "slug": "home",
+      "title": "Home",
+      "seoDescription": "Lorem ipsum massage therapy studio. Relax, restore and renew.",
+      "blocks": [
+        { "type": "hero", "heading": "Relax. Restore. Renew.", "subheading": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Therapeutic massage in a calm, quiet studio.", "image": "hero.jpg", "ctaLabel": "Book a massage", "ctaLink": "/contact" },
+        { "type": "textSection", "heading": "A quiet place to unwind", "body": ["Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam.", "Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta."], "image": "studio.jpg", "imageSide": "right", "background": "light", "spacing": "normal" },
+        { "type": "servicesGrid", "heading": "Featured services", "intro": "Mauris massa. Vestibulum lacinia arcu eget nulla.", "services": [0, 1, 2], "background": "sand", "spacing": "normal" },
+        { "type": "testimonials", "heading": "Kind words", "background": "light", "spacing": "normal" },
+        { "type": "ctaBanner", "heading": "Ready to feel your best?", "text": "Class aptent taciti sociosqu ad litora torquent per conubia nostra. Book your first session today.", "buttonLabel": "Book now", "buttonLink": "/contact", "background": "sage", "spacing": "normal" }
+      ]
+    },
+    {
+      "slug": "services",
+      "title": "Services",
+      "seoDescription": "Massage services, durations and prices. Lorem ipsum.",
+      "blocks": [
+        { "type": "textSection", "heading": "Our services", "body": ["Lorem ipsum dolor sit amet, consectetur adipiscing elit. Every session is tailored to you. Curabitur sodales ligula in libero."], "background": "sand", "spacing": "compact" },
+        { "type": "servicesGrid", "heading": "Massage menu", "intro": "All prices include a short consultation. Lorem ipsum dolor sit amet.", "services": [0, 1, 2, 3, 4, 5], "background": "light", "spacing": "normal" },
+        { "type": "ctaBanner", "heading": "Not sure which to choose?", "text": "Sed dignissim lacinia nunc. Get in touch and we'll help you pick.", "buttonLabel": "Contact us", "buttonLink": "/contact", "background": "sage", "spacing": "compact" }
+      ]
+    },
+    {
+      "slug": "about",
+      "title": "About",
+      "seoDescription": "About your licensed massage therapist. Lorem ipsum.",
+      "blocks": [
+        { "type": "textSection", "heading": "Hi, I'm Jane", "body": ["Lorem ipsum dolor sit amet, consectetur adipiscing elit. I'm a licensed massage therapist with over ten years of experience.", "Nulla facilisi. Aenean nec eros. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae."], "image": "about.jpg", "imageSide": "left", "background": "light", "spacing": "roomy" },
+        { "type": "textSection", "heading": "Certifications", "body": ["Licensed Massage Therapist (LMT), lorem ipsum state board", "Certified in Prenatal Massage, dolor sit amet institute", "Hot Stone Therapy Certification, consectetur academy"], "bodyStyle": "list", "background": "sage", "spacing": "normal" },
+        { "type": "testimonials", "heading": "What clients say", "background": "light", "spacing": "normal" }
+      ]
+    },
+    {
+      "slug": "contact",
+      "title": "Contact / Book",
+      "seoDescription": "Book a massage or get in touch. Lorem ipsum.",
+      "blocks": [
+        { "type": "contact", "heading": "Get in touch", "address": "123 Lorem Street, Ipsum City, CA 90210", "phone": "(555) 123-4567", "email": "hello@example.com", "hours": ["Mon–Fri: 9am – 7pm", "Saturday: 10am – 4pm", "Sunday: Closed"], "mapEmbedUrl": "https://www.openstreetmap.org/export/embed.html?bbox=-118.42%2C34.06%2C-118.38%2C34.09&layer=mapnik", "bookingUrl": "https://calendly.com", "formAction": "https://formspree.io/f/your-form-id", "background": "light", "spacing": "normal" }
+      ]
+    },
+    {
+      "slug": "faq",
+      "title": "FAQ",
+      "seoDescription": "Frequently asked questions. Lorem ipsum.",
+      "blocks": [
+        { "type": "faq", "heading": "Frequently asked questions", "background": "light", "spacing": "roomy" },
+        { "type": "ctaBanner", "heading": "Still have questions?", "text": "Lorem ipsum dolor sit amet. We're happy to help.", "buttonLabel": "Contact us", "buttonLink": "/contact", "background": "sand", "spacing": "compact" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "title": "Services",
+  "seoDescription": "Massage services, durations and prices. Lorem ipsum.",
+  "blocks": [
+    {
+      "_template": "textSection",
+      "heading": "Our services",
+      "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Every session is tailored to you. Curabitur sodales ligula in libero.",
+      "imageSide": "right",
+      "background": "sand",
+      "spacing": "compact"
+    },
+    {
+      "_template": "servicesGrid",
+      "heading": "Massage menu",
+      "intro": "All prices include a short consultation. Lorem ipsum dolor sit amet.",
+      "items": [
+        {
+          "name": "Swedish Massage",
+          "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Gentle, flowing strokes to ease tension.",
+          "duration": "60 min",
+          "price": "$90",
+          "image": "/uploads/swedish.jpg"
+        },
+        {
+          "name": "Deep Tissue",
+          "description": "Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Focused pressure for knots.",
+          "duration": "60 min",
+          "price": "$110",
+          "image": "/uploads/deep-tissue.jpg"
+        },
+        {
+          "name": "Hot Stone",
+          "description": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.",
+          "duration": "75 min",
+          "price": "$125",
+          "image": "/uploads/hot-stone.jpg"
+        },
+        {
+          "name": "Prenatal Massage",
+          "description": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat.",
+          "duration": "60 min",
+          "price": "$100",
+          "image": "/uploads/prenatal.jpg"
+        },
+        {
+          "name": "Sports Massage",
+          "description": "Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt.",
+          "duration": "45 min",
+          "price": "$85",
+          "image": "/uploads/sports.jpg"
+        },
+        {
+          "name": "Aromatherapy",
+          "description": "Curabitur pretium tincidunt lacus. Nulla gravida orci a odio, essential oils included.",
+          "duration": "90 min",
+          "price": "$140",
+          "image": "/uploads/aromatherapy.jpg"
+        }
+      ],
+      "background": "light",
+      "spacing": "normal"
+    },
+    {
+      "_template": "ctaBanner",
+      "heading": "Not sure which to choose?",
+      "text": "Sed dignissim lacinia nunc. Get in touch and we'll help you pick.",
+      "buttonLabel": "Contact us",
+      "buttonLink": "/contact",
+      "background": "sage",
+      "spacing": "compact"
+    }
+  ]
+}

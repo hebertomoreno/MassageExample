@@ -1,0 +1,30 @@
+{
+  "name": "@massage/shared",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./types": "./src/types.ts",
+    "./theme": "./src/theme.ts",
+    "./components/*": "./src/components/*.tsx",
+    "./styles/index": "./src/styles/index.ts",
+    "./styles/site.css": "./src/styles/site.css",
+    "./content/*": "./content/*",
+    "./placeholders/*": "./placeholders/*"
+  },
+  "peerDependencies": {
+    "react": "^19.2.9"
+  },
+  "dependencies": {
+    "@fontsource-variable/cormorant-garamond": "^5.3.0",
+    "@fontsource-variable/fraunces": "^5.3.0",
+    "@fontsource-variable/inter": "^5.3.0",
+    "@fontsource-variable/lora": "^5.3.0",
+    "@fontsource-variable/nunito-sans": "^5.3.0",
+    "@fontsource-variable/work-sans": "^5.3.0"
+  },
+  "devDependencies": {
+    "sharp": "0.35.4"
+  }
+}

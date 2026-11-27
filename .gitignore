@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.next/
+.env
+.env.local
+*.db
+*.db-journal
+*.sqlite
+directus/uploads/
+directus/database/
+payload/media/
+# payload/public/media is committed: the hosted demo serves the seeded images from it
+elementor/wordpress/
+.DS_Store
+tina/__generated__/
+sites/tina/public/admin/

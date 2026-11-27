@@ -1,0 +1,12 @@
+{
+  "name": "massage-elementor",
+  "private": true,
+  "description": "WordPress + Elementor version of the massage example, running in WordPress Playground (no PHP/MySQL/Docker needed).",
+  "scripts": {
+    "setup": "rm -rf wordpress && mkdir wordpress && wp-playground-cli server --port 9400 --mount-before-install=./wordpress:/wordpress --mount-before-install=./setup:/setup --mount-before-install=../shared:/shared --blueprint=./blueprint.json --wordpress-install-mode=download-and-install",
+    "start": "wp-playground-cli server --port 9400 --mount-before-install=./wordpress:/wordpress --mount-before-install=./setup:/setup --mount-before-install=../shared:/shared --wordpress-install-mode=do-not-attempt-installing --login"
+  },
+  "dependencies": {
+    "@wp-playground/cli": "3.1.66"
+  }
+}

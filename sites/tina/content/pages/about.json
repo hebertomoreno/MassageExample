@@ -1,0 +1,43 @@
+{
+  "title": "About",
+  "seoDescription": "About your licensed massage therapist. Lorem ipsum.",
+  "blocks": [
+    {
+      "_template": "textSection",
+      "heading": "Hi, I'm Jane",
+      "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. I'm a licensed massage therapist with over ten years of experience.\n\nNulla facilisi. Aenean nec eros. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae.",
+      "image": "/uploads/about.jpg",
+      "imageSide": "left",
+      "background": "light",
+      "spacing": "roomy"
+    },
+    {
+      "_template": "textSection",
+      "heading": "Certifications",
+      "body": "- Licensed Massage Therapist (LMT), lorem ipsum state board\n- Certified in Prenatal Massage, dolor sit amet institute\n- Hot Stone Therapy Certification, consectetur academy",
+      "imageSide": "right",
+      "background": "sage",
+      "spacing": "normal"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "What clients say",
+      "items": [
+        {
+          "quote": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. I left feeling completely renewed.",
+          "author": "Maria L."
+        },
+        {
+          "quote": "Sed ut perspiciatis unde omnis iste natus error sit voluptatem. The best massage in town.",
+          "author": "James R."
+        },
+        {
+          "quote": "Nemo enim ipsam voluptatem quia voluptas sit aspernatur. Calm, professional and kind.",
+          "author": "Priya S."
+        }
+      ],
+      "background": "light",
+      "spacing": "normal"
+    }
+  ]
+}

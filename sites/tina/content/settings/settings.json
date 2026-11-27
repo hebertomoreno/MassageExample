@@ -1,0 +1,41 @@
+{
+  "siteName": "Serenity Massage",
+  "primaryColor": "#5f7a61",
+  "accentColor": "#c9a27e",
+  "fontChoice": "classic",
+  "bookingUrl": "/contact",
+  "bookingLabel": "Book now",
+  "navLinks": [
+    {
+      "label": "Home",
+      "url": "/"
+    },
+    {
+      "label": "Services",
+      "url": "/services"
+    },
+    {
+      "label": "About",
+      "url": "/about"
+    },
+    {
+      "label": "FAQ",
+      "url": "/faq"
+    },
+    {
+      "label": "Contact",
+      "url": "/contact"
+    }
+  ],
+  "footerText": "© 2026 Serenity Massage. Lorem ipsum dolor sit amet.",
+  "socialLinks": [
+    {
+      "label": "Instagram",
+      "url": "https://instagram.com"
+    },
+    {
+      "label": "Facebook",
+      "url": "https://facebook.com"
+    }
+  ]
+}

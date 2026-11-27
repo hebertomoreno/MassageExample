@@ -1,0 +1,82 @@
+{
+  "title": "Home",
+  "seoDescription": "Lorem ipsum massage therapy studio. Relax, restore and renew.",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Relax. Restore. Renew.",
+      "subheading": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Therapeutic massage in a calm, quiet studio.",
+      "image": "/uploads/hero.jpg",
+      "ctaLabel": "Book a massage",
+      "ctaLink": "/contact"
+    },
+    {
+      "_template": "textSection",
+      "heading": "A quiet place to unwind",
+      "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam.\n\nSed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta.",
+      "image": "/uploads/studio.jpg",
+      "imageSide": "right",
+      "background": "light",
+      "spacing": "normal"
+    },
+    {
+      "_template": "servicesGrid",
+      "heading": "Featured services",
+      "intro": "Mauris massa. Vestibulum lacinia arcu eget nulla.",
+      "items": [
+        {
+          "name": "Swedish Massage",
+          "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Gentle, flowing strokes to ease tension.",
+          "duration": "60 min",
+          "price": "$90",
+          "image": "/uploads/swedish.jpg"
+        },
+        {
+          "name": "Deep Tissue",
+          "description": "Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Focused pressure for knots.",
+          "duration": "60 min",
+          "price": "$110",
+          "image": "/uploads/deep-tissue.jpg"
+        },
+        {
+          "name": "Hot Stone",
+          "description": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.",
+          "duration": "75 min",
+          "price": "$125",
+          "image": "/uploads/hot-stone.jpg"
+        }
+      ],
+      "background": "sand",
+      "spacing": "normal"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Kind words",
+      "items": [
+        {
+          "quote": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. I left feeling completely renewed.",
+          "author": "Maria L."
+        },
+        {
+          "quote": "Sed ut perspiciatis unde omnis iste natus error sit voluptatem. The best massage in town.",
+          "author": "James R."
+        },
+        {
+          "quote": "Nemo enim ipsam voluptatem quia voluptas sit aspernatur. Calm, professional and kind.",
+          "author": "Priya S."
+        }
+      ],
+      "background": "light",
+      "spacing": "normal"
+    },
+    {
+      "_template": "ctaBanner",
+      "heading": "Ready to feel your best?",
+      "text": "Class aptent taciti sociosqu ad litora torquent per conubia nostra. Book your first session today.",
+      "buttonLabel": "Book now",
+      "buttonLink": "/contact",
+      "background": "sage",
+      "spacing": "normal"
+    }
+  ]
+}

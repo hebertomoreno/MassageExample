@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Serenity Massage · CMS demo</title>
+  <meta name="robots" content="noindex">
+  <style>
+    :root {
+      --ink: #2f3430; --muted: #66706a; --line: #e2ddd3;
+      --bg: #fbfaf7; --sand: #f1e9dd; --sage: #e3eadf; --primary: #5f7a61;
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; background: var(--bg); color: var(--ink);
+      font: 17px/1.6 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    main { width: min(100% - 2.5rem, 960px); margin: 0 auto; padding: 4.5rem 0 3rem; }
+    h1, h2 { font-family: ui-serif, Georgia, "Times New Roman", serif; font-weight: 500; line-height: 1.15; margin: 0 0 .5rem; }
+    h1 { font-size: clamp(2.2rem, 5vw, 3.2rem); text-wrap: balance; }
+    h2 { font-size: 1.75rem; }
+    .lead { color: var(--muted); max-width: 40rem; margin: 0 0 2.5rem; }
+    .grid { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); }
+    .card {
+      background: #fff; border-radius: var(--radius); padding: 2rem;
+      box-shadow: 0 10px 30px rgb(47 52 48 / .07); display: flex; flex-direction: column; gap: 1rem;
+    }
+    .tag { display: inline-block; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--primary); font-weight: 600; }
+    .card p { margin: 0; color: var(--muted); }
+    .buttons { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: auto; padding-top: .5rem; }
+    .button {
+      display: inline-block; padding: .75em 1.4em; border-radius: 999px; text-decoration: none; font-weight: 600;
+      background: var(--primary); color: #fff; transition: filter .15s;
+    }
+    .button:hover { filter: brightness(1.08); }
+    .button--ghost { background: transparent; color: var(--primary); box-shadow: inset 0 0 0 2px var(--primary); }
+    .button:focus-visible { outline: 3px solid #c9a27e; outline-offset: 2px; }
+    .login { background: var(--sand); border-radius: 10px; padding: .8rem 1rem; font-size: .95rem; }
+    .login code { font: 600 .95rem ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--ink); white-space: nowrap; }
+    .tries { margin-top: 3rem; background: var(--sage); border-radius: var(--radius); padding: 2rem; }
+    .tries ol { margin: .5rem 0 0; padding-left: 1.2rem; }
+    footer { color: var(--muted); font-size: .9rem; margin-top: 2.5rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="tag">Website editor demo</span>
+    <h1>Pick an editor to try</h1>
+    <p class="lead">
+      The same small website, built two ways. Open the site to see it, then open the editor and
+      change things: text, images, the order of sections, colors and fonts. Changes you publish show up on the site.
+    </p>
+
+    <div class="grid">
+      <section class="card">
+        <span class="tag">Option A</span>
+        <h2>Payload</h2>
+        <p>Edit in a form on the left with a live preview of the page on the right. Changes stay a draft until you press <strong>Publish</strong>.</p>
+        <div class="login">Log in with <code>client@example.com</code> / <code>massage-demo-123</code></div>
+        <div class="buttons">
+          <a class="button" data-link="payloadAdmin" href="#">Edit in Payload</a>
+          <a class="button button--ghost" data-link="payloadSite" href="#">View site</a>
+        </div>
+      </section>
+
+      <section class="card">
+        <span class="tag">Option B</span>
+        <h2>Tina</h2>
+        <p>Click any text on the page to edit it, with the form in a sidebar. Saving publishes; the site updates in about a minute.</p>
+        <div class="login">Log in with the TinaCloud invite you received by email.</div>
+        <div class="buttons">
+          <a class="button" data-link="tinaAdmin" href="#">Edit in Tina</a>
+          <a class="button button--ghost" data-link="tinaSite" href="#">View site</a>
+        </div>
+      </section>
+    </div>
+
+    <section class="tries">
+      <h2>Things to try</h2>
+      <ol>
+        <li>Change the big heading on the homepage.</li>
+        <li>Add a "Call to action" section to the About page and drag it higher.</li>
+        <li>Set a section's background to Sage, or its spacing to Roomy.</li>
+        <li>In the site settings, change the main color or the font pair.</li>
+      </ol>
+    </section>
+
+    <footer>Feel free to experiment: the Payload demo resets every night, and Tina keeps a full history of every change.</footer>
+  </main>
+
+  <script>
+    // Deployed URLs: update these after creating the Vercel projects.
+    const LINKS = {
+      payloadSite: 'https://massage-payload.vercel.app/',
+      payloadAdmin: 'https://massage-payload.vercel.app/admin',
+      tinaSite: 'https://massage-tina.vercel.app/',
+      tinaAdmin: 'https://massage-tina.vercel.app/admin',
+    };
+    for (const a of document.querySelectorAll('[data-link]')) a.href = LINKS[a.dataset.link];
+  </script>
+</body>
+</html>

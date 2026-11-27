@@ -1,0 +1,25 @@
+{
+  "name": "@massage/site-directus",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --port 3101",
+    "build": "next build",
+    "start": "next start --port 3101"
+  },
+  "dependencies": {
+    "@directus/sdk": "27.2.0",
+    "@directus/visual-editing": "2.1.0",
+    "@massage/shared": "*",
+    "next": "16.4.6",
+    "server-only": "^0.0.1",
+    "react": "19.2.9",
+    "react-dom": "19.2.9"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "typescript": "5.7.3"
+  }
+}

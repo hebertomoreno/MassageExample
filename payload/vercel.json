@@ -1,0 +1,5 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- . ../shared",
+  "crons": [{ "path": "/api/reset-demo", "schedule": "0 7 * * *" }]
+}
